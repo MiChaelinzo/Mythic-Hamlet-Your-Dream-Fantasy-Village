@@ -1,0 +1,2 @@
+FT_1.0_URPAdditive(Unity6) filter=lfs diff=lfs merge=lfs -text
+FT_1.0_HDRPAdditive(Unity6) filter=lfs diff=lfs merge=lfs -text
